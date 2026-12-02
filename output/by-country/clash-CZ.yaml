@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
+- name: 🇨🇿 CZ 01 - xiaohe
   type: vless
-  server: 104.239.72.115
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-280b0a7588b1
+  server: 153.76.190.31
+  port: 2083
+  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 2rzim6eyu4cs.eizekdesu9es.workers.dev
+  servername: speedtestmark.com
   network: ws
   ws-opts:
-    path: /stream/PANEL_ZEUS/280b0a7588b1/loc-3
+    path: /vless-ws
     headers:
-      Host: 2rzim6eyu4cs.eizekdesu9es.workers.dev
+      Host: 153.76.190.31
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
+  - 🇨🇿 CZ 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
+  - 🇨🇿 CZ 01 - xiaohe
 rules:
 - MATCH,PROXIES
