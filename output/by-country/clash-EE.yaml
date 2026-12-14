@@ -6,16 +6,16 @@ log-level: info
 proxies:
 - name: 🇪🇪 EE 01 - xiaohe
   type: vless
-  server: 79.182.72.1
+  server: 79.182.72.116
   port: 443
-  uuid: 63752397-93b6-4508-960e-d02af372e220
+  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-  servername: 4d4f0et.ee5.safetunn.shop
-  client-fingerprint: chrome
+    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
+  servername: 4cbbbbt.nl28.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
