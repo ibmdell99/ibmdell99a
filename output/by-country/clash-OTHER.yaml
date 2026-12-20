@@ -1,0 +1,34 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🌐 其他地区 (Other) 01 - xiaohe
+  type: vless
+  server: 104.16.231.132
+  port: 443
+  uuid: e4e408d6-0040-4a8f-81a7-ac4297c73a78
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: rangers-lawyer-intend-journalist.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /49d3ae2f3ff2755edf3df545
+    headers:
+      Host: rangers-lawyer-intend-journalist.trycloudflare.com
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🌐 其他地区 (Other) 01 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🌐 其他地区 (Other) 01 - xiaohe
+rules:
+- MATCH,PROXIES
