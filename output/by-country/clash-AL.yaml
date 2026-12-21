@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇦🇱 AL 01 - xiaohe
   type: vless
-  server: 78.232.2.237
+  server: 78.232.5.178
   port: 443
   uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
   udp: true
@@ -15,13 +15,16 @@ proxies:
   servername: y0ag4t.qevdul.ir
 - name: 🇦🇱 AL 02 - xiaohe
   type: vless
-  server: 5.78.24.42
+  server: 3b4fabt.al1.safetunn.shop
   port: 443
-  uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+  uuid: 9c4a26fc-cacb-4beb-a13a-9d4df0916277
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: y0ag4t.qevdul.ir
+  reality-opts:
+    public-key: q7ml3L9p9qjbO6j_iAne1kbGEwGUTBIjE-5PBo9gtHg
+  servername: 3b4fabt.al1.safetunn.shop
+  client-fingerprint: firefox
 - name: 🇦🇱 AL 03 - xiaohe
   type: vless
   server: 78.232.32.197
@@ -33,7 +36,7 @@ proxies:
   servername: y0ag4t.qevdul.ir
 - name: 🇦🇱 AL 04 - xiaohe
   type: vless
-  server: 78.232.4.205
+  server: 78.232.4.117
   port: 443
   uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
   udp: true
@@ -42,7 +45,7 @@ proxies:
   servername: y0ag4t.qevdul.ir
 - name: 🇦🇱 AL 05 - xiaohe
   type: vless
-  server: 78.232.4.117
+  server: 78.232.4.205
   port: 443
   uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
   udp: true
@@ -51,7 +54,7 @@ proxies:
   servername: y0ag4t.qevdul.ir
 - name: 🇦🇱 AL 06 - xiaohe
   type: vless
-  server: 78.232.5.178
+  server: 78.232.2.237
   port: 443
   uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
   udp: true
