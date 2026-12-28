@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: cdn.dobrotogether.fun
+  server: 91.215.42.128
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
   udp: true
@@ -20,7 +20,7 @@ proxies:
       Host: cdn.dobrotogether.fun
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   type: vless
-  server: 91.215.42.128
+  server: cdn.dobrotogether.fun
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
   udp: true

@@ -23,6 +23,13 @@ proxies:
   skip-cert-verify: true
   servername: 178.93.231.8
 - name: 🇺🇦 UA 03 - xiaohe
+  type: ss
+  server: 194.38.23.137
+  port: 51348
+  cipher: chacha20-ietf-poly1305
+  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
+  udp: true
+- name: 🇺🇦 UA 04 - xiaohe
   type: vmess
   server: 178.94.237.8
   port: 1270
@@ -41,6 +48,7 @@ proxy-groups:
   - 🇺🇦 UA 01 - xiaohe
   - 🇺🇦 UA 02 - xiaohe
   - 🇺🇦 UA 03 - xiaohe
+  - 🇺🇦 UA 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,5 +57,6 @@ proxy-groups:
   - 🇺🇦 UA 01 - xiaohe
   - 🇺🇦 UA 02 - xiaohe
   - 🇺🇦 UA 03 - xiaohe
+  - 🇺🇦 UA 04 - xiaohe
 rules:
 - MATCH,PROXIES
